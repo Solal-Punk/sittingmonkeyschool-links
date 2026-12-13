@@ -588,3 +588,14 @@ html { scroll-behavior: smooth; }
 @media (min-width: 768px) {
   .container { max-width: 520px; }
 }
+
+
+/* Onglets (toggle des catégories) */
+.js-tabs .magnets { display: none; }
+.js-tabs .magnets.is-active { display: flex; animation: tabIn .25s ease; }
+@keyframes tabIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.js-tabs .magnets .section-head { margin-top: 18px; }
+.section-nav a { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.section-nav a.is-active { background: var(--gold-bright); border-color: var(--gold-bright); color: var(--forest-deep); }
+.tab-count { font-size: 0.72rem; font-weight: 700; min-width: 18px; height: 18px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; background: rgba(246, 241, 228, 0.18); padding: 0 5px; }
+.section-nav a.is-active .tab-count { background: rgba(15, 42, 28, 0.18); }

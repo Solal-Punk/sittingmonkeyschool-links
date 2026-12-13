@@ -74,7 +74,7 @@
 
     {% if sections %}
     <nav class="section-nav" aria-label="Catégories">
-      {% for section in sections %}<a href="#cat-{{ forloop.index }}">{{ section.title }}</a>{% endfor %}
+      {% for section in sections %}<a href="#cat-{{ forloop.index }}" data-tab="cat-{{ forloop.index }}">{{ section.title }} <span class="tab-count">{{ section.cards.size }}</span></a>{% endfor %}
     </nav>
     {% for section in sections %}
     <section class="magnets" id="cat-{{ forloop.index }}" aria-labelledby="cat-{{ forloop.index }}-title">
