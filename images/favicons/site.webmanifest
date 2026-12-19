@@ -1,0 +1,21 @@
+{
+  "name": "L'École du Singe Assis",
+  "short_name": "Singe Assis",
+  "description": "Les liens de L'École du Singe Assis · Sitting Monkey School",
+  "icons": [
+    {
+      "src": "/assets/img/favicons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/favicons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/index.html",
+  "theme_color": "#2c2d2b",
+  "background_color": "#2c2d2b",
+  "display": "fullscreen"
+}
