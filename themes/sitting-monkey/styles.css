@@ -599,3 +599,13 @@ html { scroll-behavior: smooth; }
 .section-nav a.is-active { background: var(--gold-bright); border-color: var(--gold-bright); color: var(--forest-deep); }
 .tab-count { font-size: 0.72rem; font-weight: 700; min-width: 18px; height: 18px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; background: rgba(246, 241, 228, 0.18); padding: 0 5px; }
 .section-nav a.is-active .tab-count { background: rgba(15, 42, 28, 0.18); }
+
+
+/* Le site de l'école : 1 bouton par langue */
+.website { margin-top: 14px; padding: 18px 16px; background: var(--card-bg); border: 1px solid var(--card-border-hover); border-radius: 18px; backdrop-filter: var(--card-blur); -webkit-backdrop-filter: var(--card-blur); }
+.website-title { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 1.45rem; line-height: 1.1; color: var(--name-color); }
+.website-text { margin-top: 4px; font-size: 0.95rem; color: var(--text-secondary); }
+.website-langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+.website-langs a { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px 4px; border-radius: 999px; background: var(--badge-bg); color: var(--badge-fg); font-weight: 700; font-size: 0.92rem; white-space: nowrap; }
+.website-langs a:hover { transform: translateY(-2px); }
+.website-langs a:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }

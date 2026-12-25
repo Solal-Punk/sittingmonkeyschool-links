@@ -48,6 +48,23 @@ tagline: >-
     tout ce qu'il te faut pour te reconnecter à ton corps (et à ton enfant intérieur, on y arrive). 🐒
 
 # -----------------------------------------------------------------------------
+# Le site de l'école : 1 bouton par langue, toujours visible en haut
+# -----------------------------------------------------------------------------
+website:
+  title: "Le site de l'école"
+  text: "Ma méthode, les séances et les prix."
+  languages:
+    - label: "Français"
+      code: "fr"
+      url: "https://sittingmonkeyschool.com/fr/"
+    - label: "English"
+      code: "en"
+      url: "https://sittingmonkeyschool.com/"
+    - label: "Tiếng Việt"
+      code: "vi"
+      url: "https://sittingmonkeyschool.com/vi/"
+
+# -----------------------------------------------------------------------------
 # Cartes, rangées par catégorie
 #   badge : « Offert » ou un prix (« 27 € »)
 #   image : fichier dans themes/sitting-monkey/images/magnets/
@@ -163,7 +180,7 @@ sections:
         alt: "Un singe de profil, le regard au loin"
 
   - title: "In English"
-    sub: "Sessions and resources for English speakers."
+    sub: "Let's meet, in English."
     cards:
       - title: "Free Discovery Call"
         meta: "Video call · 30 min"
@@ -174,15 +191,6 @@ sections:
         url: "https://cal.com/sittingmonkeyscheduling/discovery"
         image: "./images/magnets/discovery-en.jpg"
         alt: "Solal, smiling"
-
-      - title: "School of the Sitting Monkey"
-        meta: "Website · online sessions"
-        hook: "For English speakers!"
-        text: "Somatic coaching, sophrology, NVC and improv, online and in English. Discover the school and book a session."
-        cta: "Visit the website"
-        url: "https://www.sittingmonkeyschool.com"
-        image: "./images/magnets/english.jpg"
-        alt: "Un dragonnier sous le soleil, photographié par Solal"
 
 # -----------------------------------------------------------------------------
 # Social media buttons

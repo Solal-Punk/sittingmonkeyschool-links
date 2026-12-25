@@ -72,6 +72,16 @@
       </div>
     </div>
 
+    {% if website %}
+    <section class="website" aria-labelledby="website-title">
+      <h2 class="website-title" id="website-title">{{ website.title }}</h2>
+      <p class="website-text">{{ website.text }}</p>
+      <div class="website-langs">
+        {% for l in website.languages %}<a href="{{ l.url }}" lang="{{ l.code }}" hreflang="{{ l.code }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
     {% if sections %}
     <nav class="section-nav" aria-label="Catégories">
       {% for section in sections %}<a href="#cat-{{ forloop.index }}" data-tab="cat-{{ forloop.index }}">{{ section.title }} <span class="tab-count">{{ section.cards.size }}</span></a>{% endfor %}
