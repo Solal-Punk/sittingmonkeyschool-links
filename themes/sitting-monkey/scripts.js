@@ -1,37 +1,14 @@
-// Onglets : une catégorie visible à la fois (sans JS, tout reste affiché).
+// Le fil : un seul, de la photo au bouton doré qui ouvre le site.
 (function () {
-  var nav = document.querySelector('.section-nav');
-  if (!nav) return;
-  var tabs = Array.prototype.slice.call(nav.querySelectorAll('a[data-tab]'));
-  var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('data-tab')); });
-  if (!tabs.length) return;
-  document.documentElement.classList.add('js-tabs');
-  nav.setAttribute('role', 'tablist');
-
-  function show(id, focusPanel) {
-    var found = false;
-    tabs.forEach(function (t, i) {
-      var on = t.getAttribute('data-tab') === id;
-      if (on) found = true;
-      t.setAttribute('role', 'tab');
-      t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.classList.toggle('is-active', on);
-      if (panels[i]) {
-        panels[i].setAttribute('role', 'tabpanel');
-        panels[i].classList.toggle('is-active', on);
-      }
-    });
-    if (!found) show(tabs[0].getAttribute('data-tab'));
-    if (focusPanel && history.replaceState) history.replaceState(null, '', '#' + id);
+  var main = document.querySelector('main'), path = main.querySelector('.fil path');
+  var avatar = main.querySelector('.avatar'), site = main.querySelector('.site');
+  function trace() {
+    var b = main.getBoundingClientRect(), a = avatar.getBoundingClientRect(), r = site.getBoundingClientRect(), w = b.width;
+    var x = a.right - b.left - 2, y = a.top - b.top + a.height * .55, fin = r.top - b.top + r.height / 2;
+    path.setAttribute('d', 'M' + x + ' ' + y + 'C' + (w + 6) + ' ' + (y - 10) + ' ' + (w + 4) + ' ' + (y + (fin - y) * .7) + ' ' + w * .9 + ' ' + fin);
   }
-
-  tabs.forEach(function (t) {
-    t.addEventListener('click', function (e) {
-      e.preventDefault();
-      show(t.getAttribute('data-tab'), true);
-    });
-  });
-
-  var start = (location.hash || '').replace('#', '');
-  show(start || tabs[0].getAttribute('data-tab'));
+  trace();
+  addEventListener('resize', trace);
+  addEventListener('load', trace);
+  if (document.fonts) document.fonts.ready.then(trace);
 })();

@@ -20,7 +20,7 @@ lang: "fr"
 #   dark  — always render dark mode
 # Note: dark-first themes (e.g. terminal-retro) ignore "light" — their
 # whole identity is the dark palette.
-color_scheme: auto
+color_scheme: dark
 
 # -----------------------------------------------------------------------------
 # Plugins — none needed for this site right now. See plugins/README.md if
@@ -39,25 +39,21 @@ google_analytics_id:
 title: "École du Singe Assis"
 avatar: "./images/avatar.png"
 name: "L'École du Singe Assis"
-tagline: >-
-    <span class="pill pill-gold">Coaching somatique</span>
-    <span class="pill pill-sage">Sophrologie</span>
-    <span class="pill pill-gold">CNV</span>
-    <span class="pill pill-sage">Impro</span>
-    <br>
-    tout ce qu'il te faut pour te reconnecter à ton corps (et à ton enfant intérieur, on y arrive). 🐒
+tagline: "Tout ce qu'il te faut pour te reconnecter à ton corps (et à ton enfant intérieur, on y arrive)."
+disciplines: "Coaching somatique · Sophrologie · CNV · Impro"
 
 # -----------------------------------------------------------------------------
-# Le site de l'école : 1 bouton par langue, toujours visible en haut
+# Le site de l'école : le bouton doré ouvre la 1re langue,
+# les autres langues sont en petit dessous
 # -----------------------------------------------------------------------------
 website:
-  title: "Le site de l'école"
-  text: "Ma méthode, les séances et les prix."
+  title: "Entrer dans l'école"
+  text: "Le site : ma méthode détaillée"
   languages:
     - label: "Français"
       code: "fr"
       url: "https://sittingmonkeyschool.com/fr/"
-    - label: "English"
+    - label: "In English"
       code: "en"
       url: "https://sittingmonkeyschool.com/"
     - label: "Tiếng Việt"
