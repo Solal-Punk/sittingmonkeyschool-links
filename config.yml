@@ -69,6 +69,16 @@ sections:
   - title: "Commence ici"
     sub: "Des outils pour revenir dans ton corps, à ton rythme. Offerts."
     cards:
+      - title: "Tu t'accroches ou tu fuis ?"
+        meta: "Test · 3 min"
+        badge: "Offert"
+        hook: "Comment tu réagis quand quelqu'un compte pour toi ?"
+        text: "12 situations du quotidien, et ton résultat tout de suite, sans e-mail."
+        cta: "Je fais le test"
+        url: "https://sittingmonkeyschool.com/fr/test-dependance-affective/"
+        image: "./images/magnets/test-liens.jpg"
+        alt: "Un singe qui compte sur ses doigts"
+
       - title: "L'avis d'expulsion"
         meta: "Outil interactif · 5 min"
         badge: "Offert"
