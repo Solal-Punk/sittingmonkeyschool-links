@@ -188,6 +188,16 @@ sections:
   - title: "In English"
     sub: "Let's meet, in English."
     cards:
+      - title: "Attachment style quiz"
+        meta: "Quiz · 3 min"
+        badge: "Free"
+        hook: "Do you cling, or do you pull away?"
+        text: "12 everyday situations, and your result right away. No email."
+        cta: "Take the quiz"
+        url: "https://sittingmonkeyschool.com/attachment-style-quiz/"
+        image: "./images/magnets/test-liens.jpg"
+        alt: "A monkey counting on its fingers"
+
       - title: "Free Discovery Call"
         meta: "Video call · 30 min"
         badge: "Free"
