@@ -1,0 +1,46 @@
+/* Une liste de liens, aux couleurs de sittingmonkeyschool.com : noir, écru, or, et un fil. */
+@font-face{font-family:"DM Serif";src:url(fonts/serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--ink:#eae7dd;--soft:#a9a79d;--gold:#edd387;--serif:"DM Serif",Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#050505;color:var(--ink);font:400 16px/1.5 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+main{position:relative;max-width:520px;margin:auto;padding:44px 20px 36px;text-align:center}
+main>*{position:relative}
+.fil{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fil path{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round}
+
+.avatar{width:104px;height:104px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 18px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:32px;line-height:1.08}
+.metiers{color:var(--gold);font-size:15px;margin-top:10px}
+.intro{color:var(--soft);font-size:15px;max-width:22em;margin:8px auto 56px;text-wrap:balance}
+
+.lien{display:grid;grid-template-columns:52px minmax(0,1fr) 40px;align-items:center;min-height:72px;padding:9px;border-radius:36px;background:#171612;border:1px solid #38342a;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.lien+.lien{margin-top:30px}
+.lien>img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 22%}
+.mots{grid-column:2;padding:0 0 0 8px;text-wrap:balance}.mots>span{display:block}
+.nom{font-weight:600;font-size:17px;line-height:1.25;text-wrap:balance}
+.meta{color:var(--soft);font-size:14px;line-height:1.35;margin-top:3px}.meta b{color:var(--gold);font-weight:500}
+.lien:active{transform:scale(.98)}
+.site{background:var(--gold);border-color:var(--gold);color:#161510}
+.site .meta{color:#4a4327}
+.logo{width:52px;height:52px;border-radius:50%;background:#050505;display:grid;place-items:center}.logo img{display:block;width:31px;height:32px}
+.langues{display:flex;justify-content:center;gap:28px;font-size:15px;color:var(--soft);padding-top:6px}
+.langues a{padding:10px 0;text-underline-offset:.25em}
+
+section{padding-top:44px}
+h2{font-size:34px;line-height:1.1;margin-bottom:52px;color:var(--gold)}
+/* le singe : il saute de bouton en bouton, puis s'assoit */
+main>.singe{position:absolute;left:0;top:0;width:46px;height:48px;margin:-47px 0 0 -23px;z-index:2;pointer-events:none;visibility:hidden}
+.singe img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;animation:souffle 4s ease-in-out infinite}
+@keyframes souffle{50%{transform:scaleY(1.05)}}
+footer{padding-top:40px;color:var(--soft);font-size:14px}
+footer a{display:inline-block;padding:10px 0;color:var(--ink);font-size:16px;text-underline-offset:.25em}
+footer p{margin-top:8px}
+
+@media(hover:hover){.lien:hover{border-color:var(--gold)}.site:hover{background:var(--ink)}.langues a:hover,footer a:hover{color:var(--gold)}}
+@media(max-width:359px){main{padding-inline:14px}.lien{grid-template-columns:52px minmax(0,1fr) 14px}.nom{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
